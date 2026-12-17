@@ -27,7 +27,7 @@ define('DB_SERVER', getenv('DB_SERVER') ?: '127.0.0.1');
 define('DB_PORT', (int) (getenv('DB_PORT') ?: 3306));
 define('DB_USERNAME', getenv('DB_USERNAME') ?: 'root');
 define('DB_PASSWORD', getenv('DB_PASSWORD') ?: '');
-define('DB_NAME', getenv('DB_NAME') ?: 'car_rental');
+define('DB_NAME', getenv('DB_NAME') ?: 'car_rental_test');
 
 // Attempt to connect to MySQL server and ensure the app database exists.
 $mysqli = @new mysqli(DB_SERVER, DB_USERNAME, DB_PASSWORD, '', DB_PORT);
